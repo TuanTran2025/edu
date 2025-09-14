@@ -1,0 +1,92 @@
+{
+  "header": {
+    "courses": "Courses",
+    "about": "About",
+    "instructors": "Instructors",
+    "contact": "Contact",
+    "login": "Login",
+    "cart": "Cart"
+  },
+  "hero": {
+    "platform_tag": "🎓 #1 Online Learning Platform",
+    "title_1": "Master New",
+    "title_2": "Skills Online",
+    "description": "Transform your career with expert-led courses. Learn at your own pace with hands-on projects and real-world applications.",
+    "start_learning": "Start Learning Now",
+    "watch_demo": "Watch Demo",
+    "students": "Students",
+    "courses": "Courses",
+    "rating": "Rating"
+  },
+  "featured_courses": {
+    "title": "Featured",
+    "title_highlight": "Courses",
+    "description": "Discover our most popular courses designed by industry experts to help you achieve your career goals",
+    "enroll_now": "Enroll Now",
+    "view_all": "View All Courses",
+    "by": "by",
+    "off": "OFF"
+  },
+  "why_choose_us": {
+    "title": "Why Choose",
+    "title_highlight": "EduMaster",
+    "description": "We're committed to providing the best online learning experience with cutting-edge technology and expert guidance",
+    "expert_instructors": "Expert Instructors",
+    "expert_instructors_desc": "Learn from industry professionals with years of real-world experience",
+    "flexible_learning": "Flexible Learning",
+    "flexible_learning_desc": "Study at your own pace with lifetime access to course materials",
+    "community_support": "Community Support",
+    "community_support_desc": "Join a vibrant community of learners and get help when you need it",
+    "support_247": "24/7 Support",
+    "support_247_desc": "Get assistance anytime with our dedicated support team",
+    "global_access": "Global Access",
+    "global_access_desc": "Access courses from anywhere in the world on any device",
+    "certificates": "Certificates",
+    "certificates_desc": "Earn industry-recognized certificates upon course completion",
+    "active_students": "Active Students",
+    "expert_courses": "Expert Courses",
+    "success_rate": "Success Rate",
+    "support_available": "Support Available"
+  },
+  "instructors": {
+    "title": "Meet Our",
+    "title_highlight": "Expert Instructors",
+    "description": "Learn from industry leaders who have shaped the future of technology and business",
+    "view_profile": "View Profile",
+    "view_all": "View All Instructors",
+    "courses": "courses"
+  },
+  "testimonials": {
+    "title": "Student",
+    "title_highlight": "Success Stories",
+    "description": "Hear from our graduates who have transformed their careers and achieved their dreams",
+    "job_placement": "Job Placement Rate",
+    "job_placement_desc": "Within 6 months of graduation",
+    "salary_increase": "Average Salary Increase",
+    "salary_increase_desc": "After course completion",
+    "student_satisfaction": "Student Satisfaction",
+    "student_satisfaction_desc": "Based on 10,000+ reviews"
+  },
+  "newsletter": {
+    "title": "Stay Updated with Latest Courses",
+    "description": "Get notified about new courses, exclusive discounts, and learning tips delivered straight to your inbox",
+    "placeholder": "Enter your email address",
+    "subscribe": "Subscribe",
+    "join_note": "Join 50,000+ learners who trust us with their inbox. Unsubscribe anytime."
+  },
+  "footer": {
+    "description": "Empowering learners worldwide with expert-led online courses. Transform your career and achieve your dreams with our comprehensive training programs.",
+    "courses": "Courses",
+    "company": "Company",
+    "support": "Support",
+    "community": "Community",
+    "follow_us": "Follow us:",
+    "copyright": "© 2024 EduMaster. All rights reserved.",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "cookie": "Cookie Policy"
+  },
+  "toast": {
+    "not_implemented": "🚧 This feature isn't implemented yet—but don't worry! You can request it in your next prompt! 🚀"
+  }
+}

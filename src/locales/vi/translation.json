@@ -1,0 +1,92 @@
+{
+  "header": {
+    "courses": "Khóa học",
+    "about": "Về chúng tôi",
+    "instructors": "Giảng viên",
+    "contact": "Liên hệ",
+    "login": "Đăng nhập",
+    "cart": "Giỏ hàng"
+  },
+  "hero": {
+    "platform_tag": "🎓 Nền tảng học trực tuyến số 1",
+    "title_1": "Làm chủ kỹ năng",
+    "title_2": "mới trực tuyến",
+    "description": "Thay đổi sự nghiệp của bạn với các khóa học do chuyên gia hàng đầu giảng dạy. Học theo tốc độ của riêng bạn với các dự án thực hành và ứng dụng thực tế.",
+    "start_learning": "Bắt đầu học ngay",
+    "watch_demo": "Xem Demo",
+    "students": "Học viên",
+    "courses": "Khóa học",
+    "rating": "Đánh giá"
+  },
+  "featured_courses": {
+    "title": "Các khóa học",
+    "title_highlight": "nổi bật",
+    "description": "Khám phá các khóa học phổ biến nhất của chúng tôi được thiết kế bởi các chuyên gia trong ngành để giúp bạn đạt được mục tiêu nghề nghiệp",
+    "enroll_now": "Đăng ký ngay",
+    "view_all": "Xem tất cả khóa học",
+    "by": "bởi",
+    "off": "GIẢM"
+  },
+  "why_choose_us": {
+    "title": "Tại sao chọn",
+    "title_highlight": "EduMaster",
+    "description": "Chúng tôi cam kết cung cấp trải nghiệm học tập trực tuyến tốt nhất với công nghệ tiên tiến và sự hướng dẫn của chuyên gia",
+    "expert_instructors": "Giảng viên chuyên gia",
+    "expert_instructors_desc": "Học hỏi từ các chuyên gia trong ngành với nhiều năm kinh nghiệm thực tế",
+    "flexible_learning": "Học tập linh hoạt",
+    "flexible_learning_desc": "Học theo tốc độ của riêng bạn với quyền truy cập trọn đời vào tài liệu khóa học",
+    "community_support": "Hỗ trợ cộng đồng",
+    "community_support_desc": "Tham gia một cộng đồng người học sôi nổi và nhận trợ giúp khi bạn cần",
+    "support_247": "Hỗ trợ 24/7",
+    "support_247_desc": "Nhận hỗ trợ bất cứ lúc nào với đội ngũ hỗ trợ tận tâm của chúng tôi",
+    "global_access": "Truy cập toàn cầu",
+    "global_access_desc": "Truy cập các khóa học từ mọi nơi trên thế giới trên mọi thiết bị",
+    "certificates": "Chứng chỉ",
+    "certificates_desc": "Nhận chứng chỉ được công nhận trong ngành sau khi hoàn thành khóa học",
+    "active_students": "Học viên tích cực",
+    "expert_courses": "Khóa học chuyên gia",
+    "success_rate": "Tỷ lệ thành công",
+    "support_available": "Hỗ trợ có sẵn"
+  },
+  "instructors": {
+    "title": "Gặp gỡ các",
+    "title_highlight": "giảng viên chuyên gia",
+    "description": "Học hỏi từ các nhà lãnh đạo ngành, những người đã định hình tương lai của công nghệ và kinh doanh",
+    "view_profile": "Xem hồ sơ",
+    "view_all": "Xem tất cả giảng viên",
+    "courses": "khóa học"
+  },
+  "testimonials": {
+    "title": "Câu chuyện",
+    "title_highlight": "thành công của học viên",
+    "description": "Lắng nghe từ các học viên tốt nghiệp của chúng tôi, những người đã thay đổi sự nghiệp và đạt được ước mơ của mình",
+    "job_placement": "Tỷ lệ có việc làm",
+    "job_placement_desc": "Trong vòng 6 tháng sau khi tốt nghiệp",
+    "salary_increase": "Mức tăng lương trung bình",
+    "salary_increase_desc": "Sau khi hoàn thành khóa học",
+    "student_satisfaction": "Sự hài lòng của học viên",
+    "student_satisfaction_desc": "Dựa trên hơn 10.000 đánh giá"
+  },
+  "newsletter": {
+    "title": "Cập nhật các khóa học mới nhất",
+    "description": "Nhận thông báo về các khóa học mới, giảm giá độc quyền và mẹo học tập được gửi thẳng đến hộp thư của bạn",
+    "placeholder": "Nhập địa chỉ email của bạn",
+    "subscribe": "Đăng ký",
+    "join_note": "Tham gia cùng hơn 50.000 người học tin tưởng chúng tôi. Hủy đăng ký bất cứ lúc nào."
+  },
+  "footer": {
+    "description": "Trao quyền cho người học trên toàn thế giới với các khóa học trực tuyến do chuyên gia hướng dẫn. Thay đổi sự nghiệp và đạt được ước mơ của bạn với các chương trình đào tạo toàn diện của chúng tôi.",
+    "courses": "Khóa học",
+    "company": "Công ty",
+    "support": "Hỗ trợ",
+    "community": "Cộng đồng",
+    "follow_us": "Theo dõi chúng tôi:",
+    "copyright": "© 2024 EduMaster. Mọi quyền được bảo lưu.",
+    "terms": "Điều khoản dịch vụ",
+    "privacy": "Chính sách bảo mật",
+    "cookie": "Chính sách cookie"
+  },
+  "toast": {
+    "not_implemented": "🚧 Tính năng này chưa được triển khai—nhưng đừng lo! Bạn có thể yêu cầu nó trong lời nhắc tiếp theo của mình! 🚀"
+  }
+}
